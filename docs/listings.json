@@ -16,7 +16,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_206261750",
@@ -34,7 +34,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11491217",
@@ -52,7 +52,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11491254",
@@ -70,25 +70,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
-    },
-    {
-      "id": "redfin_206812048",
-      "address": "13 Mina Way, Boston, MA 02135",
-      "price": 2399000,
-      "beds": 5,
-      "baths": 6.0,
-      "sqft": 4094,
-      "image_url": null,
-      "redfin_url": "https://www.redfin.com/MA/Boston/13-Mina-Way-02135/home/206812048",
-      "zillow_url": null,
-      "compass_url": null,
-      "commute_minutes": 15,
-      "commute_is_estimate": true,
-      "has_office": false,
-      "priority_score": 2,
-      "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11463252",
@@ -106,7 +88,25 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
+    },
+    {
+      "id": "redfin_11465986",
+      "address": "22 Bracebridge Rd, Newton, MA 02459",
+      "price": 2450000,
+      "beds": 6,
+      "baths": 5.0,
+      "sqft": 4112,
+      "image_url": null,
+      "redfin_url": "https://www.redfin.com/MA/Newton/22-Bracebridge-Rd-02459/home/11465986",
+      "zillow_url": null,
+      "compass_url": null,
+      "commute_minutes": 19,
+      "commute_is_estimate": true,
+      "has_office": false,
+      "priority_score": 2,
+      "source": "redfin",
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11492872",
@@ -124,7 +124,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_189954134",
@@ -142,43 +142,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
-    },
-    {
-      "id": "redfin_11465986",
-      "address": "22 Bracebridge Rd, Newton, MA 02459",
-      "price": 2550000,
-      "beds": 6,
-      "baths": 5.0,
-      "sqft": 4112,
-      "image_url": null,
-      "redfin_url": "https://www.redfin.com/MA/Newton/22-Bracebridge-Rd-02459/home/11465986",
-      "zillow_url": null,
-      "compass_url": null,
-      "commute_minutes": 19,
-      "commute_is_estimate": true,
-      "has_office": false,
-      "priority_score": 2,
-      "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
-    },
-    {
-      "id": "redfin_205363475",
-      "address": "19 21 Maple Park, Newton, MA 02459",
-      "price": 2598000,
-      "beds": 5,
-      "baths": 4.5,
-      "sqft": 3639,
-      "image_url": null,
-      "redfin_url": "https://www.redfin.com/MA/Newton/19-21-Maple-Park-02459/unit-1/home/205363475",
-      "zillow_url": null,
-      "compass_url": null,
-      "commute_minutes": 18,
-      "commute_is_estimate": true,
-      "has_office": false,
-      "priority_score": 2,
-      "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_205670224",
@@ -196,7 +160,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11452624",
@@ -214,7 +178,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11499915",
@@ -232,7 +196,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11489565",
@@ -250,7 +214,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11485019",
@@ -268,7 +232,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11450952",
@@ -286,7 +250,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_201503844",
@@ -304,7 +268,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11475471",
@@ -322,7 +286,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11434980",
@@ -340,7 +304,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11444468",
@@ -358,7 +322,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_177813960",
@@ -376,25 +340,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
-    },
-    {
-      "id": "redfin_11725543",
-      "address": "41 Longmeadow Rd, Wellesley, MA 02482",
-      "price": 2995000,
-      "beds": 5,
-      "baths": 3.5,
-      "sqft": 4585,
-      "image_url": null,
-      "redfin_url": "https://www.redfin.com/MA/Wellesley/41-Longmeadow-Rd-02482/home/11725543",
-      "zillow_url": null,
-      "compass_url": null,
-      "commute_minutes": 35,
-      "commute_is_estimate": true,
-      "has_office": false,
-      "priority_score": 2,
-      "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_54576160",
@@ -412,7 +358,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11490826",
@@ -430,7 +376,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11466044",
@@ -448,7 +394,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11443252",
@@ -466,7 +412,25 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
+    },
+    {
+      "id": "redfin_8977129",
+      "address": "16 Rockland St, Wellesley, MA 02481",
+      "price": 3095000,
+      "beds": 5,
+      "baths": 4.5,
+      "sqft": 5044,
+      "image_url": null,
+      "redfin_url": "https://www.redfin.com/MA/Wellesley/16-Rockland-St-02481/home/8977129",
+      "zillow_url": null,
+      "compass_url": null,
+      "commute_minutes": 32,
+      "commute_is_estimate": true,
+      "has_office": false,
+      "priority_score": 2,
+      "source": "redfin",
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_8990364",
@@ -484,7 +448,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11478836",
@@ -502,7 +466,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11490505",
@@ -520,7 +484,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11454430",
@@ -538,7 +502,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11484641",
@@ -556,7 +520,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11492038",
@@ -574,7 +538,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11429733",
@@ -592,7 +556,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11466549",
@@ -610,25 +574,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
-    },
-    {
-      "id": "redfin_8977129",
-      "address": "16 Rockland St, Wellesley, MA 02481",
-      "price": 3195000,
-      "beds": 5,
-      "baths": 4.5,
-      "sqft": 5044,
-      "image_url": null,
-      "redfin_url": "https://www.redfin.com/MA/Wellesley/16-Rockland-St-02481/home/8977129",
-      "zillow_url": null,
-      "compass_url": null,
-      "commute_minutes": 32,
-      "commute_is_estimate": true,
-      "has_office": false,
-      "priority_score": 2,
-      "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_206875000",
@@ -646,25 +592,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
-    },
-    {
-      "id": "redfin_11420742",
-      "address": "214 Upland Rd, Newton, MA 02460",
-      "price": 3295000,
-      "beds": 5,
-      "baths": 3.5,
-      "sqft": 6031,
-      "image_url": null,
-      "redfin_url": "https://www.redfin.com/MA/Newton/214-Upland-Rd-02460/home/11420742",
-      "zillow_url": null,
-      "compass_url": null,
-      "commute_minutes": 19,
-      "commute_is_estimate": true,
-      "has_office": false,
-      "priority_score": 2,
-      "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11486484",
@@ -682,7 +610,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_8970310",
@@ -700,7 +628,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_8984458",
@@ -718,7 +646,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_201622064",
@@ -736,7 +664,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_201490261",
@@ -754,7 +682,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11413617",
@@ -772,7 +700,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_49750073",
@@ -790,25 +718,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
-    },
-    {
-      "id": "redfin_11426947",
-      "address": "367 Otis St, Newton, MA 02465",
-      "price": 3500000,
-      "beds": 7,
-      "baths": 4.5,
-      "sqft": 6888,
-      "image_url": null,
-      "redfin_url": "https://www.redfin.com/MA/Newton/367-Otis-St-02465/home/11426947",
-      "zillow_url": null,
-      "compass_url": null,
-      "commute_minutes": 22,
-      "commute_is_estimate": true,
-      "has_office": false,
-      "priority_score": 2,
-      "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11472520",
@@ -826,7 +736,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_201628391",
@@ -844,25 +754,7 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
-    },
-    {
-      "id": "redfin_202036196",
-      "address": "315 Langley Rd, Newton, MA 02459",
-      "price": 2350000,
-      "beds": 4,
-      "baths": 4.5,
-      "sqft": 3872,
-      "image_url": null,
-      "redfin_url": "https://www.redfin.com/MA/Newton/315-Langley-Rd-02459/unit-A/home/202036196",
-      "zillow_url": null,
-      "compass_url": null,
-      "commute_minutes": 17,
-      "commute_is_estimate": true,
-      "has_office": false,
-      "priority_score": 0,
-      "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_206148263",
@@ -880,7 +772,7 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_201630070",
@@ -898,7 +790,7 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_8979317",
@@ -916,7 +808,7 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_8968591",
@@ -934,7 +826,7 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_182600176",
@@ -952,7 +844,7 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     },
     {
       "id": "redfin_11500755",
@@ -970,9 +862,9 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-11-29T21:06:49.243222+00:00"
+      "last_seen": "2026-12-02T11:31:35.936136+00:00"
     }
   ],
-  "last_updated": "2026-11-29T21:06:49.243222+00:00",
-  "total": 54
+  "last_updated": "2026-12-02T11:31:35.936136+00:00",
+  "total": 48
 }
