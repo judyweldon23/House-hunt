@@ -16,7 +16,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_206261750",
@@ -34,7 +34,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11491217",
@@ -52,7 +52,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11491254",
@@ -70,7 +70,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_206812048",
@@ -88,7 +88,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11463252",
@@ -106,7 +106,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11465986",
@@ -124,7 +124,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11492872",
@@ -142,7 +142,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_205670224",
@@ -160,7 +160,25 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
+    },
+    {
+      "id": "redfin_11454584",
+      "address": "45 Westbourne Ter, Brookline, MA 02446",
+      "price": 2699000,
+      "beds": 6,
+      "baths": 4.0,
+      "sqft": 4654,
+      "image_url": null,
+      "redfin_url": "https://www.redfin.com/MA/Brookline/45-Westbourne-Ter-02446/home/11454584",
+      "zillow_url": null,
+      "compass_url": null,
+      "commute_minutes": 9,
+      "commute_is_estimate": true,
+      "has_office": false,
+      "priority_score": 2,
+      "source": "redfin",
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11452624",
@@ -178,7 +196,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11489565",
@@ -196,7 +214,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11450952",
@@ -214,7 +232,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11475471",
@@ -232,7 +250,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11434980",
@@ -250,7 +268,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11444468",
@@ -268,7 +286,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_196296414",
@@ -286,7 +304,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_54576160",
@@ -304,7 +322,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11490826",
@@ -322,7 +340,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11466044",
@@ -340,7 +358,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11443252",
@@ -358,7 +376,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_8977129",
@@ -376,7 +394,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11478836",
@@ -394,7 +412,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11490505",
@@ -412,7 +430,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11454430",
@@ -430,7 +448,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11484641",
@@ -448,7 +466,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11492038",
@@ -466,7 +484,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11429733",
@@ -484,7 +502,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11466549",
@@ -502,7 +520,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_8970310",
@@ -520,7 +538,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_8984458",
@@ -538,7 +556,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_201622064",
@@ -556,7 +574,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_201490261",
@@ -574,7 +592,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_49750073",
@@ -592,7 +610,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_8963125",
@@ -610,7 +628,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11472520",
@@ -628,7 +646,7 @@
       "has_office": false,
       "priority_score": 2,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_206148263",
@@ -646,7 +664,7 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_182600176",
@@ -664,7 +682,7 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_8968591",
@@ -682,7 +700,7 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     },
     {
       "id": "redfin_11500755",
@@ -700,9 +718,9 @@
       "has_office": false,
       "priority_score": 0,
       "source": "redfin",
-      "last_seen": "2026-12-16T06:17:18.653995+00:00"
+      "last_seen": "2026-12-17T18:11:56.445024+00:00"
     }
   ],
-  "last_updated": "2026-12-16T06:17:18.653995+00:00",
-  "total": 39
+  "last_updated": "2026-12-17T18:11:56.445024+00:00",
+  "total": 40
 }
